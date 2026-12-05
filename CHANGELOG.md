@@ -1,5 +1,9 @@
 # Änderungen
 
+## [0.11.1] - 2026-12-05
+
+Wartung: aktuelle Versionen der mitgelieferten Bibliotheken (u. a. FastAPI 0.165, Uvicorn 0.55, PyMuPDF 2.2). An der Bedienung ändert sich nichts.
+
 ## [0.11.0] - 2026-11-22
 
 Neu:
